@@ -1,0 +1,9 @@
+item,value
+rows_in,5320379
+missing_values,0
+unmapped_regions,0
+non_positive_price_or_area,0
+negative_age_set_to_zero,225
+basement_or_zero_floor,282
+rows_out,5320379
+regions,17

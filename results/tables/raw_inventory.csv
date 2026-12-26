@@ -1,0 +1,11 @@
+file,rows,missing_values,regions,price_min_10k_krw,price_median_10k_krw,price_max_10k_krw
+KRAFT_Transactions_2015.csv,702690,0,17,400.0,22300.0,770000.0
+KRAFT_Transactions_2016.csv,608967,0,17,600.0,23700.0,820000.0
+KRAFT_Transactions_2017.csv,555973,0,17,700.0,25000.0,1053000.0
+KRAFT_Transactions_2018.csv,495193,0,17,500.0,25900.0,810000.0
+KRAFT_Transactions_2019.csv,525316,0,17,550.0,25800.0,840000.0
+KRAFT_Transactions_2020.csv,799414,0,17,515.0,27300.0,775000.0
+KRAFT_Transactions_2021.csv,564435,0,17,400.0,24000.0,1200000.0
+KRAFT_Transactions_2022.csv,254273,0,17,600.0,20480.0,1450000.0
+KRAFT_Transactions_2023.csv,375869,0,17,600.0,30800.0,1800000.0
+KRAFT_Transactions_2024.csv,438249,0,17,400.0,33500.0,2500000.0
