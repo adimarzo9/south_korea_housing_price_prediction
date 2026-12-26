@@ -1,5 +1,7 @@
 # Predicting South Korean apartment sale prices
 
+Link to my capstone project video : [https://youtu.be/eGtN-VIWwbk](https://youtu.be/eGtN-VIWwbk)
+
 This repository predicts apartment sale prices from property characteristics and region. It compares four models: linear regression, Ridge regression, random forest and XGBoost. The models are trained on 2015-2023 and tested on 2024.
 
 ## Setup and Usage Instructions
