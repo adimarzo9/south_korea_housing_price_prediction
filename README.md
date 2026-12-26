@@ -60,7 +60,7 @@ Capstone_Project_ADA/
 
 2. **Verify the sale files exist:**
    ```bash
-   ls data/data_raw/KRAFT/ventes
+   ls data/data_raw/KRAFT/sales
    ```
 
 3. **Run the main script:**
