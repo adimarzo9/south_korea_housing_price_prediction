@@ -1,0 +1,36 @@
+# License
+
+## KRAFT Dataset v1.0
+
+Copyright (c) 2026 Sejin Myung and Hyungjoon Kim
+
+The KRAFT Dataset, including the harmonized dataset structure, English variable names, metadata files, preprocessing documentation, validation report, and other original documentation created for this release, is made available under the Creative Commons Attribution 4.0 International License (CC BY 4.0), unless otherwise noted.
+
+You are free to share and adapt the KRAFT Dataset compilation for any purpose, including research, education, and commercial use, provided that appropriate credit is given, a link to the license is provided, and changes are indicated.
+
+License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+https://creativecommons.org/licenses/by/4.0/
+
+## Source Data Notice
+
+KRAFT integrates data collected from multiple public or official sources, including the Ministry of Land, Infrastructure and Transport, the Bank of Korea, the Ministry of Data and Statistics, the Korean Statistical Information Service, Schoolinfo, the Korea Education and Research Information Service, housing price statistics providers, and the Economic Policy Uncertainty database.
+
+The original source data remain subject to the terms and conditions of the respective source institutions. Users should review the source-specific terms summarized in `Source_Metadata.csv` and cite or acknowledge the original source institutions when reusing the dataset.
+
+The CC BY 4.0 license applied to KRAFT covers the dataset compilation, harmonized structure, metadata, documentation, and other original contributions made for this release. It does not override any rights, restrictions, or terms that may apply to the original source data.
+
+## Attribution
+
+When using this dataset, please cite KRAFT and acknowledge the original source institutions where appropriate.
+
+Recommended citation before DOI registration:
+
+Myung, S., & Kim, H. J. (2026). KRAFT: Korean Residential Apartment Fundamentals and Transactions. Version 1.0.
+
+The Zenodo DOI and final public release date will be added after repository registration.
+
+## No Warranty
+
+The dataset is provided for research, educational, and analytical purposes. It is distributed on an "as is" basis, without warranties or representations of any kind.
+
+The apartment transaction records are based on public disclosure data and should not be used as legally binding transaction evidence. Users are responsible for verifying whether the dataset is appropriate for their intended use.

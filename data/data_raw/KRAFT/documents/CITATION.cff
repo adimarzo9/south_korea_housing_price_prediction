@@ -1,0 +1,39 @@
+cff-version: 1.2.0
+message: "If you use KRAFT, please cite version 1.0 using the metadata below."
+title: "KRAFT: Korean Residential Apartment Fundamentals and Transactions"
+type: dataset
+authors:
+  - family-names: "Myung"
+    given-names: "Sejin"
+  - family-names: "Kim"
+    given-names: "Hyungjoon"
+    orcid: "https://orcid.org/0000-0003-4580-489X"
+version: "1.0"
+doi: "10.5281/zenodo.21320079"
+date-released: "2026-07-12"
+url: "https://doi.org/10.5281/zenodo.21320079"
+license: "CC-BY-4.0"
+abstract: "KRAFT is a nationwide transaction-level dataset of South Korean apartment sales integrated with macro-financial, demographic, educational, housing-market, consumer-sentiment, and economic policy uncertainty indicators. The dataset covers January 2015 to December 2024 and includes 5,320,379 apartment sale transactions across all 17 first-level administrative regions of South Korea."
+keywords:
+  - "Korean housing market"
+  - "apartment transactions"
+  - "real estate"
+  - "housing market"
+  - "macro-financial indicators"
+  - "demographic indicators"
+  - "education indicators"
+  - "consumer sentiment"
+  - "economic policy uncertainty"
+  - "South Korea"
+preferred-citation:
+  type: dataset
+  title: "KRAFT: Korean Residential Apartment Fundamentals and Transactions"
+  authors:
+    - family-names: "Myung"
+      given-names: "Sejin"
+    - family-names: "Kim"
+      given-names: "Hyungjoon"
+      orcid: "https://orcid.org/0000-0003-4580-489X"
+  version: "1.0"
+  doi: "10.5281/zenodo.21320079"
+  year: 2026
